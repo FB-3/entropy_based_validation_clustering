@@ -30,12 +30,12 @@ blas=1.0=mkl
 bleach=6.4.0=py311haa95532_0
 brotlicffi=1.2.0.1=py311hd7fb8db_0
 bzip2=1.0.8=h2bbff1b_6
-ca-certificates=2026.9.25=haa95532_0
+ca-certificates=2026.10.20=haa95532_0
 cached-property=2.0.1=pyhcf101f3_0
 cached_property=2.0.1=pyhcf101f3_0
 cachetools=6.2.6=pyhd8ed1ab_0
 cairo=1.18.4=he9e932c_0
-certifi=2026.7.22=py311haa95532_0
+certifi=2026.10.23=pyhd3eb1b0_0
 cffi=2.1.1=py311h1c6eee0_0
 charset-normalizer=3.4.7=py311haa95532_0
 cloudpickle=3.1.2=pyhcf101f3_1
@@ -93,6 +93,7 @@ ipython_pygments_lexers=1.1.1=py311haa95532_0
 ipywidgets=8.1.9=py311haa95532_0
 jedi=0.20.0=py311haa95532_0
 jinja2=3.1.6=py311haa95532_1
+joblib=1.6.0=py311haa95532_0
 json5=0.15.0=py311haa95532_0
 jsonschema=4.26.0=py311haa95532_0
 jsonschema-specifications=2025.9.1=py311haa95532_0
@@ -249,6 +250,7 @@ rfc3339-validator=0.1.4=py311haa95532_0
 rfc3986-validator=0.1.1=py311haa95532_0
 rich=15.0.0=pyhcf101f3_0
 rpds-py=0.28.0=py311h114bc41_0
+scikit-learn=1.7.1=py311h3fbe716_0
 scipy=1.17.1=py311h97a0a95_1
 seaborn=0.13.2=py311haa95532_4
 send2trash=1.8.3=py311haa95532_0
